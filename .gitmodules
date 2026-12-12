@@ -1,0 +1,3 @@
+[submodule "src/external/dobby"]
+	path = src/external/dobby
+	url = https://github.com/LSPosed/Dobby.git
