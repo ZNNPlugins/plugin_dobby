@@ -1,0 +1,19 @@
+{
+  "changelog": "https://raw.githubusercontent.com/ZNNPlugins/plugin_dobby/refs/heads/update/changelog.md",
+  "libUrl": {
+    "arm64-v8a": {
+      "inline": "https://github.com/ZNNPlugins/plugin_dobby/releases/download/v0.1.0/libinline_dobby-arm64-v8a.so"
+    },
+    "armeabi-v7a": {
+      "inline": "https://github.com/ZNNPlugins/plugin_dobby/releases/download/v0.1.0/libinline_dobby-armeabi-v7a.so"
+    },
+    "x86": {
+      "inline": "https://github.com/ZNNPlugins/plugin_dobby/releases/download/v0.1.0/libinline_dobby-x86.so"
+    },
+    "x86_64": {
+      "inline": "https://github.com/ZNNPlugins/plugin_dobby/releases/download/v0.1.0/libinline_dobby-x86_64.so"
+    }
+  },
+  "version": "v0.1.0",
+  "versionCode": 4
+}
